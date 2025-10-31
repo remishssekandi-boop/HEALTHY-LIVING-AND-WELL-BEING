@@ -1,0 +1,204 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	text-align: center;
+	line-height: 2.0;
+	font-family: Georgia, 'Times New Roman', Times, serif;
+	font-size: 25px;
+	background: beige;
+
+}
+.stat{
+	display: flex;
+	justify-content: space-between;
+	font-size: x-large;
+}
+.logoo a{
+	display: flex;
+	justify-content: space-between;
+	text-decoration: none;
+	font-size: larger;
+}
+.logoo img{
+	width: 30%;
+	border-radius: 50%;
+	box-shadow: 0px 20px 30px rgb(92, 130, 137) ;
+}
+.vid img , vid h1{
+	width: 90%;
+	padding:60px 0px;
+	margin:0 auto;
+	border-top-left-radius: 30%;
+	border-bottom-right-radius: 30%;
+	border-top-right-radius: 10%;
+	border-bottom-left-radius: 10%;
+}
+article{
+	width: 92%;
+	margin: 0 auto;
+
+}
+.info img{
+	width: 65%;
+	margin: 0 auto;
+	padding: 40px;
+}
+.info img{
+	width: 70%;
+	border-radius: 20%;
+}
+.aware{
+	display: flex;
+	justify-content: space-between;
+	width: 75%;
+	margin: 0 auto;
+	padding: 20px 40px 40px 40px;
+}
+.ware img{
+	border-radius: 50%;
+	border: 1px solid beige;
+	box-shadow: 0 10px 25px rgba(0.4, 0.4, 0.3, 0.5);
+
+}
+.info h2, .info p{
+	padding: 40px;
+}
+.pic img{
+	width: 20%;
+	margin: 0 auto;
+	border-radius: 50%;
+
+}
+footer{
+	background: lightslategray;
+	width: 100%;
+
+}.remarks button{
+	padding: 10px;
+	margin: 20px;
+	color: rgba(125, 30, 30);
+	border-radius: 30px;
+	border: none;
+	background: rgb(55, 126, 188);
+	width: 50%;
+	font-size: larger;
+}
+
+.remarks button:  hover{
+	background: blue;
+	color: aliceblue;
+	cursor: pointer;
+
+}
+.remarks a{
+	text-decoration: none;
+	text-transform: capitalize;
+	background: rgb(59, 126, 188);
+
+}
+
+.logooo{
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+
+}
+.logoo img{
+	width: 30%;
+	border-radius: 50%;
+	box-shadow: 0px 20px 30px rgb(92, 130, 137);
+
+
+}
+.h{
+	width: 75%;
+	margin: 0 auto;
+	padding: 40px 0px;
+	font-size: larger;
+
+}
+.h img{
+	border-radius: 30%;
+}
+.h h2{
+	padding: 30px;
+}
+video{
+	width: 75%;
+	border-radius: 40%;
+	box-shadow: 0px 20px 30px rgb(92, 130 ,135);
+
+}
+.purpose h4, .purpose p{
+	padding: 10px;
+	font-size: large;
+}
+.purpose{
+	width: 70%;
+	margin: 0 auto;
+	padding-bottom: 30%;
+
+}
+.imgs{
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+
+}
+.imgs div img{
+	border-radius: 40px;
+
+}
+.contactinfo{
+	width: 80%;
+	margin: 0 auto;
+	font-size: x-large;
+	padding: 30px;
+
+}
+.banner, .location{
+	background: blue;
+	border-radius: 40%;
+	margin-top: 40%;
+}
+form{
+	width: 100%;
+}
+form input, textarea{
+	width: 60%;
+	padding: 8px;
+	margin: 10px 10px;
+	border-radius: 20%;
+	border: 1px solid black;
+
+}
+form button{
+	width: 10%;
+	margin: 0 auto;
+	border-radius: 20%;
+	margin-bottom: 60%;
+
+}
+.b img{
+	width: 90%;
+	border-radius: 10px;
+}
+@media(max-width: 600px){
+
+}
+.img-fluid{
+	display: block;
+	margin: 20px auto;
+	max-width: 100%;
+	height: auto;
+	border-radius: 10px;
+}
+img {
+  display: block; 
+  margin: 20px auto;       
+  max-width: 90%; 
+  height: auto;          
+  border-radius: 10px;    
+}
+
